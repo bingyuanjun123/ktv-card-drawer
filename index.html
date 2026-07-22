@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>命题KTV题目抽卡器</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bg-decor">
+        <div class="sticker sticker-1">★</div>
+        <div class="sticker sticker-2">♪</div>
+        <div class="sticker sticker-3">✿</div>
+        <div class="sticker sticker-4">◆</div>
+        <div class="sticker sticker-5">♡</div>
+        <div class="sticker sticker-6">☆</div>
+        <div class="sticker sticker-7">✦</div>
+        <div class="sticker sticker-8">❀</div>
+        <div class="sticker sticker-9">♫</div>
+        <div class="sticker sticker-10">❋</div>
+        <div class="tape tape-1"></div>
+        <div class="tape tape-2"></div>
+        <div class="tape tape-3"></div>
+        <div class="tape tape-4"></div>
+    </div>
+
+    <div class="container">
+        <header class="header">
+            <h1 class="title">
+                <span class="title-word">命</span>
+                <span class="title-word">题</span>
+                <span class="title-word">KTV</span>
+                <span class="title-word">题</span>
+                <span class="title-word">目</span>
+                <span class="title-word">抽</span>
+                <span class="title-word">卡</span>
+                <span class="title-word">器</span>
+            </h1>
+            <p class="subtitle">~ 今天唱什么？抽一张就知道 ~</p>
+        </header>
+
+        <main class="main-content">
+            <div class="card-display-area">
+                <div class="card-slot" id="cardSlot">
+                    <div class="slot-hint">
+                        <p>↓ 按下按钮抽卡 ↓</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button class="draw-btn" id="drawBtn">
+                    <span class="btn-text">抽 卡</span>
+                    <span class="btn-icon">🎴</span>
+                </button>
+                <button class="refresh-btn" id="refreshBtn">
+                    <span class="btn-text">🔄 刷新本轮</span>
+                </button>
+            </div>
+
+            <div class="stats">
+                <span class="stat-item">已抽取: <span id="drawnCount">0</span> / 83</span>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>✨ 每首歌都是一个故事 ✨</p>
+        </footer>
+    </div>
+
+    <div class="overlay" id="overlay">
+        <div class="card-container" id="cardContainer">
+            <div class="card" id="card">
+                <div class="card-face card-front">
+                    <div class="card-pattern">
+                        <div class="pattern-star">★</div>
+                        <div class="pattern-star pattern-star-2">☆</div>
+                        <div class="pattern-heart">♡</div>
+                        <div class="pattern-note">♪</div>
+                        <div class="pattern-flower">✿</div>
+                    </div>
+                    <div class="card-label">KTV</div>
+                    <div class="card-sub-label">抽卡</div>
+                </div>
+                <div class="card-face card-back">
+                    <div class="card-number" id="cardNumber">No.01</div>
+                    <div class="card-divider">❀ ❀ ❀</div>
+                    <div class="card-question" id="cardQuestion"></div>
+                    <div class="card-footer">
+                        <span>~ 尽情演唱 ~</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="close-btn" id="closeBtn">×</button>
+    </div>
+
+    <div class="drawing-overlay" id="drawingOverlay">
+        <div class="drawing-cards">
+            <div class="drawing-card drawing-card-1"></div>
+            <div class="drawing-card drawing-card-2"></div>
+            <div class="drawing-card drawing-card-3"></div>
+            <div class="drawing-card drawing-card-4"></div>
+            <div class="drawing-card drawing-card-5"></div>
+        </div>
+        <div class="drawing-text">抽取中...</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
